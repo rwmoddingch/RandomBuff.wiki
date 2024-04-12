@@ -4,18 +4,25 @@
 MonoBehaviour -> BuffCardRenderer
 ## 字段
 ```csharp
-//该渲染器当前渲染卡牌的静态信息
 internal BuffStaticData _buffStaticData
 ```
+该渲染器当前渲染卡牌的静态信息
+***
+
 ```csharp
-//该渲染器的唯一id
 internal int _id
 ```
+该渲染器的唯一id
+***
+
 ```csharp
-//正面贴图
 internal Texture _cardTextureFront
 ```
+正面贴图
+***
+
 ```csharp
-//背面贴图
 internal Texture _cardTextureBack
 ```
+背面贴图
+***
