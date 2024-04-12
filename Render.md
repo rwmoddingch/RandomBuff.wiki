@@ -1,5 +1,5 @@
 # 命名空间 RandomBuff.Render.CardRender
-处理卡牌的渲染，主要基于unity相关的组件。
+处理卡牌的渲染，主要基于 unity 相关的组件。
 ## 类型
 **BuffCardRenderer**：卡牌渲染器，管理单个卡牌的各种渲染相关的资源和组件。  
 **CardCameraController**：卡牌渲染器组件，管理单个卡牌的渲染相机。  
@@ -15,3 +15,16 @@
 专用于游戏内hud绘制condition相关的ui。
 ## 类型
 **BuffConditionHUD**：专用于游戏内hud绘制condition相关的ui。
+
+# 命名空间 RandomBuff.Render.UI.Component
+包含各种 UI 组件
+## 类型
+**BuffCardTimer**：具有动画效果的数字显示，目前用于游戏内UI绘制计时器。  
+**BuffCountDisplay**：具有动画效果的数字显示，目前用于绘制经验条。  
+**BuffLevelBar**：经验条基类。
+* **BuffLevelBarDynamic**：继承自 BuffLevelBar ，动态经验条，具有动画效果。  
+* **BuffLevelBarStatic**：继承自 BuffLevelBar ，静态经验条，不具有动画效果。  
+# 命名空间 RandomBuff.Render.UI.Notification
+用于在 Menu 界面中以弹窗形式展示信息
+## 类型
+**NotificationBanner**：信息弹窗的基类
